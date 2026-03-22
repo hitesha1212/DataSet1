@@ -1,0 +1,13 @@
+.splash-container{
+  height:100vh;
+  width:100vw;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:#b5b7fb;
+}
+
+.logo{
+  height:110px;
+  transform:scale(3);
+}

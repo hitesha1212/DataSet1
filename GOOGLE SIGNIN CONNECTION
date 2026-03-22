@@ -1,0 +1,15 @@
+import { signInWithPopup } from "firebase/auth";
+import { auth, provider, db } from "./firebase";
+import { doc, setDoc, getDoc } from "firebase/firestore";
+
+const handleGoogleLogin = async () => {
+  try {
+    const result = await signInWithPopup(auth, provider);
+    const user = result.user;
+
+    console.log("User selected:", user.email);
+
+  } catch (error) {
+    console.error("Login Error:", error.message);
+  }
+};
